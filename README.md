@@ -1,6 +1,6 @@
 # Retail Insights Assistant --- GenAI Powered Analytics System
 
-**Author:** Pedda Manikanta Kantheti
+**Author:** Dhanush
 
 ------------------------------------------------------------------------
 
